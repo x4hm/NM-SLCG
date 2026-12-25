@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+title: "NM-SLCG: reference implementation"
+message: >-
+  If you use this software, please cite both the software itself
+  (this file) and the paper it accompanies (preferred-citation).
+type: software
+version: 1.0.0
+date-released: "2026-12-24"
+license: MIT
+repository-code: "https://github.com/x4hm/NM-SLCG"
+# After Zenodo mints the DOI for the v1.0.0 release, uncomment these three
+# lines and paste the CONCEPT DOI (the "all versions" one, which always
+# resolves to the latest release).
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXX"
+url: "https://github.com/x4hm/NM-SLCG"
+abstract: >-
+  Reference implementation of NM-SLCG, a deterministic memetic algorithm that
+  couples the structured linear congruential generator x -> 2x + 1 (mod 2^n + 1)
+  with Nelder-Mead descent. The repository reproduces, bit for bit, all 56
+  published results over the CEC 2022 (D = 10 and D = 20), CEC 2005 and
+  classical benchmark suites, under the budgets prescribed by the paper.
+keywords:
+  - deterministic optimisation
+  - linear congruential generator
+  - cycle decomposition
+  - memetic algorithm
+  - Nelder-Mead method
+  - derivative-free optimisation
+  - reproducibility
+authors:
+  - family-names: Mohammed
+    given-names: "Ahmed Qasim"
+    affiliation: >-
+      Department of Computer Science and Engineering, Indian Institute of
+      Technology (ISM) Dhanbad, Dhanbad, India
+  - family-names: Banka
+    given-names: Haider
+    affiliation: >-
+      Department of Computer Science and Engineering, Indian Institute of
+      Technology (ISM) Dhanbad, Dhanbad, India
+  - family-names: Singh
+    given-names: Anamika
+    affiliation: >-
+      Department of Mathematics and Computing, Indian Institute of Technology
+      (ISM) Dhanbad, Dhanbad, India
+preferred-citation:
+  type: article
+  title: >-
+    NM-SLCG: A Deterministic Memetic Algorithm Coupling Linear Congruential
+    Generator with Nelder-Mead Descent
+  journal: Mathematics
+  year: 2026
+  notes: >-
+    Manuscript submitted. Replace this entry with the volume, article number
+    and DOI once the paper is accepted.
+  authors:
+    - family-names: Mohammed
+      given-names: "Ahmed Qasim"
+    - family-names: Banka
+      given-names: Haider
+    - family-names: Singh
+      given-names: Anamika

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Output of a run.  Not tracked, so a fresh clone actually computes the 56
+# results instead of finding them already present and skipping them.
+# The published values they are checked against live in reference_results.json.
+results/

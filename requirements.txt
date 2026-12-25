@@ -1,0 +1,7 @@
+# Exact versions used for every number in the paper (Table S1).
+# Pinned on purpose: SciPy's Nelder-Mead tie-breaking has changed between
+# releases, and the closing polish calls it, so a different SciPy can move the
+# last few digits on some functions.  The scan and the inner descent use no
+# SciPy at all.
+numpy==2.5.2
+scipy==1.16.3

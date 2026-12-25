@@ -1,0 +1,9 @@
+# Keep every tracked file byte-identical on every platform.  The benchmark
+# data is parsed numerically, so a CRLF rewrite would be harmless in practice,
+# but a reproducibility artefact should not change at all between checkouts.
+* text=auto eol=lf
+
+*.mat binary
+*.json text eol=lf
+*.txt  text eol=lf
+*.py   text eol=lf
